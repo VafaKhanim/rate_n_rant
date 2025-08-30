@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Django
+*.sqlite3
+db.sqlite3
+/media/
+*.log
+
+# Virtual environment
+venv/
+env/
+*.env
+
+# Django migrations (opsional, bəziləri commit edir)
+*/migrations/*.py
+*/migrations/*.pyc
+!*/migrations/__init__.py
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+
+# PyCharm
+*.iml
+
+
